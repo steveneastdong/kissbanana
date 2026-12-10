@@ -18,7 +18,7 @@ export const messages = {
     websites: '网站链接',
     visit: '访问',
     help: [
-      ['安装说明', '点击上方 App Store 或 Android 按钮，按提示完成安装。'],
+      ['安装说明', '点击上方 iOS 或 Android 按钮，按提示完成安装。'],
       ['链接打不开？', '请检查网络后重试，或使用上方的备用网站链接。'],
       ['官方下载', '只使用本页的下载按钮，不要安装聊天消息或其他来源发来的安装包。'],
     ],
@@ -66,7 +66,7 @@ export const messages = {
     websites: 'Website links',
     visit: 'Visit',
     help: [
-      ['Installation', 'Choose App Store or Android above and follow the installation steps.'],
+      ['Installation', 'Choose iOS or Android above and follow the installation steps.'],
       ['Link not opening?', 'Check your connection, retry, or choose an alternative website link above.'],
       ['Official downloads', 'Use the buttons on this page. Avoid files from messages or unofficial sources.'],
     ],
@@ -114,7 +114,7 @@ export const messages = {
     websites: 'Liên kết trang web',
     visit: 'Truy cập',
     help: [
-      ['Cài đặt', 'Chọn App Store hoặc Android ở trên rồi làm theo hướng dẫn cài đặt.'],
+      ['Cài đặt', 'Chọn iOS hoặc Android ở trên rồi làm theo hướng dẫn cài đặt.'],
       ['Không mở được liên kết?', 'Hãy kiểm tra kết nối mạng rồi thử lại, hoặc chọn một trang web dự phòng ở trên.'],
       ['Nguồn tải chính thức', 'Hãy dùng các nút tải trên trang này. Tránh mở tệp nhận qua tin nhắn hoặc từ nguồn không chính thức.'],
     ],
