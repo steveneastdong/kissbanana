@@ -1,58 +1,9 @@
 export const languages = [
-  { code: 'zh', label: '中文' },
   { code: 'en', label: 'English' },
   { code: 'vi', label: 'Tiếng Việt' },
 ]
 
 export const messages = {
-  zh: {
-    title: ['下载', ' APP'],
-    subtitle: '请只在本页面下载 KissBanana，避免从非官方渠道获取，保障账号安全。',
-    comingSoon: '即将上线',
-    downloadOn: '前往下载',
-    ios: 'iOS 版',
-    apk: 'Android 版',
-    googlePlay: '或前往 Google Play',
-    detected: { ios: '已识别为 iPhone / iPad', android: '已识别为 Android 设备', desktop: '请用手机扫码下载' },
-    version: '版本',
-    websites: '网站链接',
-    visit: '访问',
-    help: [
-      ['安装说明', '点击上方 iOS 或 Android 按钮，按提示完成安装。'],
-      ['链接打不开？', '请检查网络后重试，或使用上方的备用网站链接。'],
-      ['官方下载', '只使用本页的下载按钮，不要安装聊天消息或其他来源发来的安装包。'],
-    ],
-    terms: '条款与政策',
-    helpCenter: '帮助中心',
-    rights: '保留所有权利。',
-    inApp: {
-      banner: '当前在 App 内置浏览器中，可能无法下载',
-      title: '请在浏览器中打开',
-      steps: ['点击右上角「···」', '选择「在浏览器中打开」'],
-      ok: '我知道了',
-    },
-    iosGuide: {
-      title: '安装提示',
-      steps: [
-        '在弹出的对话框中点击「安装」，然后回到桌面查看安装进度。',
-        '安装完成后先不要打开，进入「设置 › 通用 › VPN与设备管理」。',
-        '在「企业级 App」中点击对应的开发者，选择「信任」。',
-        '回到桌面打开 KissBanana 即可使用。',
-      ],
-      note: '如果点击后没有反应，请使用 Safari 浏览器打开本页面。',
-      ok: '好的',
-    },
-    androidGuide: {
-      title: '安装提示',
-      steps: [
-        '安装包开始下载后，在通知栏或「文件管理 › 下载」中打开它。',
-        '如提示「禁止安装未知来源应用」，请在设置中允许浏览器安装应用。',
-        '点击「安装」，完成后即可打开 KissBanana。',
-      ],
-      ok: '好的',
-    },
-    qr: { title: '用手机扫码下载', hint: '使用手机相机或浏览器扫描二维码', close: '关闭' },
-  },
   en: {
     title: ['Download', ' APP'],
     subtitle: 'Download KissBanana only from this page. Avoid unofficial sources for your security.',
@@ -151,11 +102,4 @@ export const messages = {
   },
 }
 
-export function initialLang() {
-  const saved = localStorage.getItem('lang')
-  if (saved && messages[saved]) return saved
-  const nav = (navigator.language || '').toLowerCase()
-  if (nav.startsWith('zh')) return 'zh'
-  if (nav.startsWith('vi')) return 'vi'
-  return 'en'
-}
+export const DEFAULT_LANG = 'vi'

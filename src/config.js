@@ -32,8 +32,8 @@ export const config = {
   },
 
   websites: [
-    { name: { zh: '主站', en: 'Primary website', vi: 'Trang chính' }, url: 'https://www.banana7788.com/' },
-    { name: { zh: '备用站点 1', en: 'Alternative website 1', vi: 'Trang dự phòng 1' }, url: 'https://www.banana8899.com/' },
+    { name: { en: 'Primary website', vi: 'Trang chính' }, url: 'https://www.banana7788.com/' },
+    { name: { en: 'Alternative website 1', vi: 'Trang dự phòng 1' }, url: 'https://www.banana8899.com/' },
   ],
 
   termsUrl: '',

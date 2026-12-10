@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { QRCodeCanvas } from 'qrcode.react'
 import { config } from './config.js'
 import { detectPlatform } from './platform.js'
-import { languages, messages, initialLang } from './i18n.js'
+import { languages, messages, DEFAULT_LANG } from './i18n.js'
 import { AppleIcon, AndroidIcon, GooglePlayIcon, ShieldIcon, DownloadIcon, LinkIcon } from './icons.jsx'
 
 const POSTERS = [
@@ -44,13 +44,12 @@ function Modal({ open, onClose, children, className = '' }) {
 
 export default function App() {
   const platform = useMemo(() => detectPlatform(), [])
-  const [lang, setLang] = useState(initialLang)
+  const [lang, setLang] = useState(DEFAULT_LANG)
   const [dialog, setDialog] = useState(null) // 'inApp' | 'android' | { qr: url, label }
   const t = messages[lang]
 
   useEffect(() => {
-    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang
-    localStorage.setItem('lang', lang)
+    document.documentElement.lang = lang
   }, [lang])
 
   const stores = [
